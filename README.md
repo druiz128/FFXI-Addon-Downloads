@@ -33,6 +33,24 @@ Windower 4 addons and companion utilities maintained by **Starx**. Original auth
 
 Illustrative displays with fictional or sample data, not live gameplay. Each addon name above opens its dedicated guide, including setup, commands and visuals.
 
+### More addon previews
+
+| AbsorbWatch | AminonTP | CurTrackerPlus |
+| :---: | :---: | :---: |
+| [![AbsorbWatch illustrative preview](assets/previews/absorbwatch.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/absorbwatch.html) | [![AminonTP illustrative preview](assets/previews/aminontp.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/aminontp.html) | [![CurTrackerPlus illustrative preview](assets/previews/curtrackerplus.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/curtrackerplus.html) |
+
+| MeritDump | Omen | Skillchains |
+| :---: | :---: | :---: |
+| [![MeritDump illustrative preview](assets/previews/meritdump.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/meritdump.html) | [![Omen illustrative preview](assets/previews/omen.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/omen.html) | [![Skillchains illustrative preview](assets/previews/skillchains.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/skillchains.html) |
+
+| Synergy | TabletFinder | TargetStatus |
+| :---: | :---: | :---: |
+| [![Synergy illustrative preview](assets/previews/synergy.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/synergy.html) | [![TabletFinder illustrative preview](assets/previews/tabletfinder.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/tabletfinder.html) | [![TargetStatus illustrative preview](assets/previews/targetstatus.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/targetstatus.html) |
+
+| TreasurePool | XI Death Alert |
+| :---: | :---: |
+| [![TreasurePool illustrative preview](assets/previews/treasurepool.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/treasurepool.html) | [![XI Death Alert illustrative preview](assets/previews/xideathalert.png)](https://druiz128.github.io/FFXI-Addon-Downloads/addons/xideathalert.html) |
+
 ## Installation
 
 1. Download the individual addon ZIP.
