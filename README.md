@@ -8,7 +8,7 @@ Windower 4 addons and companion utilities maintained by **Starx**. Original auth
 
 | Addon | Version | Features | Download | Release notes |
 | --- | --- | --- | --- | --- |
-| [Workbench](https://druiz128.github.io/FFXI-Addon-Downloads/addons/workbench.html) | 2.0 · NUI Fonts | Recipe browser, material tracking, crafting and skill-up tools. | [ZIP](https://github.com/druiz128/Workbench/raw/main/Workbench%202.0/Workbench_2.0.zip) | Existing public release |
+| [Workbench](https://druiz128.github.io/FFXI-Addon-Downloads/addons/workbench.html) | 2.0.1 · NUI | Guild points, live material queues, auto crafting belts and skill-up tools. | [ZIP](https://raw.githubusercontent.com/druiz128/FFXI-Addon-Downloads/main/downloads/Workbench_2.0.1_Guild_Points_Queue_Belts.zip) | Offline tested; live test pending |
 | [Synergy](https://druiz128.github.io/FFXI-Addon-Downloads/addons/synergy.html) | 2.0.0 | Synergy recipe database, elemental controls and skill-up tools. | [ZIP](https://raw.githubusercontent.com/druiz128/FFXI-Addon-Downloads/main/downloads/Synergy_2.0.0.zip) | Existing release |
 | [TabletFinder](https://druiz128.github.io/FFXI-Addon-Downloads/addons/tabletfinder.html) | 1.7.1 | Mog-tablet scanner, searched-area coverage and saved locations. | [ZIP](https://raw.githubusercontent.com/druiz128/FFXI-Addon-Downloads/main/downloads/TabletFinder_1.7.1.zip) | Live-tested release; local map preparation required |
 | [PartyRange](https://druiz128.github.io/FFXI-Addon-Downloads/addons/partyrange.html) | 1.2 | Party distance display and configurable out-of-range alerts. | [ZIP](https://raw.githubusercontent.com/druiz128/FFXI-Addon-Downloads/main/downloads/PartyRange_1.2.zip) | UI-tested; 1.0 live-tested fallback |
@@ -22,6 +22,8 @@ Windower 4 addons and companion utilities maintained by **Starx**. Original auth
 | [XI Switch](https://druiz128.github.io/FFXI-Addon-Downloads/addons/xi-switch.html) | 1.2 | Windows companion tool for switching between FFXI instances. | [ZIP](https://github.com/druiz128/XI-Switch/releases/download/v1.2/XI-Switch-v1.2.zip) | Existing public release |
 | [AbsorbWatch](https://druiz128.github.io/FFXI-Addon-Downloads/addons/absorbwatch.html) | Upstream | Absorb tracking; upstream project by Nsane. | [Upstream](https://github.com/Nsane-FFXI/AbsorbWatch) | Upstream link only |
 | [TargetStatus](https://druiz128.github.io/FFXI-Addon-Downloads/addons/targetstatus.html) | Pending | Target status overlay. | Not available yet | Complete redistributable package pending |
+
+**Workbench fallback:** [2.0 NUI Fonts ZIP](https://github.com/druiz128/Workbench/raw/main/Workbench%202.0/Workbench_2.0.zip).
 
 **PartyRange fallback:** [1.0 ZIP](https://raw.githubusercontent.com/druiz128/FFXI-Addon-Downloads/main/downloads/PartyRange_1.0.zip) (live-tested).
 
